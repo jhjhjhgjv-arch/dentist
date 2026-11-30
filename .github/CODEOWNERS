@@ -1,0 +1,6 @@
+/src/server/        @OWNER_A
+/supabase/          @OWNER_A
+/src/app/           @OWNER_B
+/src/components/    @OWNER_B
+/messages/          @OWNER_B
+/src/lib/contracts/ @OWNER_A @OWNER_B
