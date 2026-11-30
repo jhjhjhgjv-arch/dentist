@@ -33,7 +33,11 @@ Open <http://localhost:3000>. The root redirects to `/ar`. English starts at `/e
 | `pnpm cf-typegen`                   | Generate local Wrangler types for the Worker.                      |
 | `pnpm deploy`                       | Build and deploy to Cloudflare Workers when explicitly authorized. |
 
-On native Windows, OpenNext can fail while copying dependency symlinks for the Worker bundle. The standard Next.js development server and production build work independently of the Worker preview.
+## Cloudflare Worker build and preview
+
+The `worker-build` job verifies `pnpm exec opennextjs-cloudflare build` and smoke-tests `pnpm preview` on Linux by requesting `/en` from the local Worker.
+
+On native Windows, both commands can fail with `EPERM` when OpenNext creates dependency symlinks. Try enabling Windows Developer Mode to allow symlink creation, or run the commands inside WSL. [OpenNext Windows symlink issue](https://github.com/opennextjs/opennextjs-cloudflare/issues/414)
 
 ## Structure
 
@@ -53,4 +57,4 @@ shadcn/ui is configured manually for Tailwind v4 and RTL. Component-specific pac
 
 Start each change on a branch from `main` with a descriptive name such as `feat/booking-form` or `feat/appointment-validation`. Keep commits small and use Conventional Commits. Open PRs against `main` and run lint, typecheck, tests, and build before review. CI runs on PRs and pushes to `main`.
 
-Frontend owns routes, components, and messages. Backend owns server logic and Supabase. Both developers review shared contract changes before dependent work proceeds. The CODEOWNERS handles are placeholders until the real handles are supplied. See [AGENTS.md](AGENTS.md) for agent rules.
+Frontend owns routes, components, and messages. Backend owns server logic and Supabase. Both developers review shared contract changes before dependent work proceeds. Replace `@OWNER_B` in `.github/CODEOWNERS` once the second developer's GitHub handle is available. See [AGENTS.md](AGENTS.md) for agent rules.
