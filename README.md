@@ -37,7 +37,9 @@ Open <http://localhost:3000>. The root redirects to `/ar`. English starts at `/e
 
 The `worker-build` job verifies `pnpm exec opennextjs-cloudflare build` and smoke-tests `pnpm preview` on Linux by requesting `/en` from the local Worker.
 
-On native Windows, both commands can fail with `EPERM` when OpenNext creates dependency symlinks. Try enabling Windows Developer Mode to allow symlink creation, or run the commands inside WSL. [OpenNext Windows symlink issue](https://github.com/opennextjs/opennextjs-cloudflare/issues/414)
+On native Windows, both commands can fail with `EPERM` when OpenNext creates dependency symlinks. Windows Developer Mode and WSL are reported workarounds, not verified by us. [OpenNext Windows symlink issue](https://github.com/opennextjs/opennextjs-cloudflare/issues/414)
+
+See the [Workers Builds deployment guide](docs/DEPLOYMENT.md) for dashboard settings.
 
 ## Structure
 
