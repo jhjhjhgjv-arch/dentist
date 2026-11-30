@@ -1,0 +1,10 @@
+{
+  "home": {
+    "title": "{clinic}",
+    "description": "Online booking will be available here."
+  },
+  "dashboard": {
+    "title": "Doctor dashboard",
+    "description": "Appointments will appear here."
+  }
+}
