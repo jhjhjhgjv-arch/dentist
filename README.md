@@ -59,4 +59,4 @@ shadcn/ui is configured manually for Tailwind v4 and RTL. Component-specific pac
 
 Start each change on a branch from `main` with a descriptive name such as `feat/booking-form` or `feat/appointment-validation`. Keep commits small and use Conventional Commits. Open PRs against `main` and run lint, typecheck, tests, and build before review. CI runs on PRs and pushes to `main`.
 
-Frontend owns routes, components, and messages. Backend owns server logic and Supabase. Both developers review shared contract changes before dependent work proceeds. Replace `@OWNER_B` in `.github/CODEOWNERS` once the second developer's GitHub handle is available. See [AGENTS.md](AGENTS.md) for agent rules.
+Frontend owns routes, components, and messages. Backend owns server logic and Supabase. Both developers review shared contract changes before dependent work proceeds. See the [frontend onboarding guide](docs/ONBOARDING.md) for the ownership map and [AGENTS.md](AGENTS.md) for agent rules.
